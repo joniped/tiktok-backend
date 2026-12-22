@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-backend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Serverless TikTok media extraction and streaming API supporting web, mobile, TikTok Lite, photo slideshows, and public playlists/dramas.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
